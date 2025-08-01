@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Ex3(num){
+            let f=1
+            for (let i = num; i > 1; i--) {
+                f=f*i 
+            }
+            if(num%2===0){
+                var  check=false
+            }
+            else{
+                var check=true
+            }
+            const tab = [0, 1];
+            for (let i = 2; i < num; i++) {
+                const somme = tab[i - 1] + tab[i - 2];
+                tab.push(somme);
+            }
+            return {f,check,tab}
+        }
+        console.log(Ex3(6))
+    </script>
+</body>
+</html>

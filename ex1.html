@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Ex1 (phrase){
+            reserve=phrase.split('').reverse().join('');
+            maj=phrase.split(' ').map(mot => mot.charAt(0).toUpperCase() + mot.slice(1)).join(' ');
+            len=phrase.length;
+            return {reserve,maj,len}
+        }
+        let phrase=prompt('entre phrase :')
+        console.log(Ex1(phrase))
+    </script>
+</body>
+</html>

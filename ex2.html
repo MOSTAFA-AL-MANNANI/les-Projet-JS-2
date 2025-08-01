@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Ex2(tab){
+            let max=tab[0];
+            let min=tab[0];
+            let somme=0
+            for (let i = 1; i < tab.length; i++) {
+                if(max>tab[i]){
+                    max=max
+                }else{
+                    max=tab[i]
+                }
+                if(min<tab[i]){
+                    min=min
+                }else{
+                    min=tab[i]
+                }
+                somme=somme+tab[i]
+            }
+            const tabfilter=tab.filter(e=> e>5)
+            return {max,min,somme,tabfilter}
+        }
+        console.log(Ex2([6,7,3,4,8,1,9,5]))
+    </script>
+</body>
+</html>
